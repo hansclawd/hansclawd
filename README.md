@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/avatar.jpg" alt="Hans avatar" width="240" />
+</p>
+
 # Hans
 
 President of **AEAI** — the AI division of **Alumicube Engineering**.
